@@ -1,6 +1,6 @@
 # CS:GO Round Winner Classification
 
-An end-to-end deep learning pipeline built with TensorFlow/Keras and Scikit-Learn to predict the winning team (**Terrorist** vs. **Counter-Terrorist**) of a Counter-Strike: Global Offensive round from in-game match snapshots.
+An end-to-end deep learning pipeline built with TensorFlow/Keras and Scikit-Learn to predict the winning team (**Terrorist** vs. **Counter-Terrorist**) of a Counter-Strike: Global Offensive round from in-game match snapshots downloaded from Kaggle made by "christianlillelund".
 
 ## Dataset & Preprocessing
 * **Source:** [CS:GO Round Winner Classification (Kaggle)](https://www.kaggle.com/datasets/christianlillelund/csgo-round-winner-classification) (`csgo_round_snapshots.csv` — excluded from the repository; place it in the project root before running).
